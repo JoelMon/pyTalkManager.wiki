@@ -1,3 +1,4 @@
-Welcome to the pyTalkManager wiki.
+# pyTalkManager wiki
 
-Keep checking back for updates.
+## Version Planning
+### 1.0 
