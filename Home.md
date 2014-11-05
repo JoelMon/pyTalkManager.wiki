@@ -1,4 +1,3 @@
 # pyTalkManager wiki
 
-## Version Planning
-### 1.0 
+* Version Planning
