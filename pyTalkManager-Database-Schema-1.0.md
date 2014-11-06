@@ -2,6 +2,7 @@
 This is the current state of the  SQL database schema for pyTalkManager 1.0
 
 ![SQL Schema of pyTalkManager](http://i.imgur.com/5iCn43F.png)
+[Full size of the above image](http://i.imgur.com/5iCn43F.png)
 ```
 -- Create Table: SpeakersTalks
 --------------------------------------------------------------------------------
