@@ -1,3 +1,4 @@
 # pyTalkManager wiki
 
-* [[Road Map]]
+- [[Road Map]]
+- [[pyTalkManager Database Schema 1.0]]
