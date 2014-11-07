@@ -5,7 +5,7 @@ information such as documentation, information about current and
 planned features, and instructions on how you can help the project
 grow. Continue checking back often to follow our progress.
 
-
-- [[Road Map]]
+## Planning
+- [[Road Map 1.0]]
 - [[user-case-1.0]]
 - [[pyTalkManager Database Schema 1.0]]
