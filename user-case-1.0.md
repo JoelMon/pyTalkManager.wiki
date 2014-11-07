@@ -53,7 +53,7 @@ Steps:
 6. The list of congregation reflects the addition made.
 
 
-## CTC  wishes to see full list of local speakers.
+## CTC  wishes to sort the list of brothers in various ways.
 Actors: CTC
 Context: The system knows the congregation the CTC belongs in.
 Steps:
