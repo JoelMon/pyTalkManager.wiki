@@ -27,7 +27,7 @@ Steps:
 
 6. The list of people added reflects the addition made.
 
-## CTC wants to add a Kingdom hall to the system
+## CTC wants to add a congregation to the system
 Actors: CTC
 Steps:
 
