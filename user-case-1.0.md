@@ -25,7 +25,7 @@ Steps:
    incorrect, the system displays an error message explain the problem
    and allow the CTC to correct the error.
 
-6. The list of people added reflects the addition made.
+6. The list of brothers reflects the addition made.
 
 ## CTC wants to add a congregation to the system
 Actors: CTC
@@ -50,10 +50,28 @@ Steps:
    data type is incorrect, the system displays an error message
    explain the problem and allow the CTC to correct the error.
 
-6. The list of people added reflects the addition made.
+6. The list of congregation reflects the addition made.
 
 
-## User wishes to see full list of local speakers.
+## CTC  wishes to see full list of local speakers.
 Actors: CTC
+Context: The system knows the congregation the CTC belongs in.
+Steps:
 
+1. The CTC clicks on the button "Brothers" in the main window.
 
+2. The CTC clicks on the button "List by" within the Brothers dialog.
+
+3. The Brother List by dialog opens showing the CTC various ways the
+   list of Brothers can be viewed.
+   - By local Brothers
+       - Sort the list of brothers by the local congregation of the
+         CTC.
+   - By congregation
+       - Sort the list by the selected congregation.
+   - By CTC
+       - Sort the list by CTC of other congregations.
+
+4. The CTC chooses the method he would like to view the list.
+
+5. The list of brothers updates based on the selection made in step 4.
