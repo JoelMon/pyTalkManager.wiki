@@ -1,6 +1,7 @@
 # SQL Schema for pyTalkManager 1.0
 This is the current state of the  SQLite database schema for pyTalkManager 1.0
 
+[![pyTalkManager SQLite Schema - Screenshot from 2014-11-12 13:54:47](http://i.imgur.com/s8YipNZ.png)](http://i.imgur.com/s8YipNZ.png)
 
 ```sql
 DROP TABLE IF EXISTS "Assignment";
