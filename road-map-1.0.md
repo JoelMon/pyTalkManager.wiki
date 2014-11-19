@@ -16,16 +16,16 @@ This is the road map for the development of pyTalkManager 1.0. Features and requ
     - [ ] Publisher
   - [ ] List of Talks Prepared
   - [ ] Notes
-- [ ] Data about Kingdom hall must be collected
-  - [ ] Name
-  - [ ] Contact Information
-    - [ ] Phone number
-    - [ ] Email address - In many Sign Language congregations an email will be used for speakers to send their scriptures and/or pictures to be used during their talk.
-  - [ ] Address
-  - [ ] Geo Location - Used to [estimate distance](http://www.johndcook.com/python_longitude_latitude.html) from one location to another.
-    - [ ] Latitude
-    - [ ] Longitude
-  - [ ] Notes
+- [x] Data about the congregation that must be collected
+  - [x] Name
+  - [x] Contact Information
+    - [x] Phone number
+    - [x] Email address - In many Sign Language congregations an email will be used for speakers to send their scriptures and/or pictures to be used during their talk.
+  - [x] Address
+  - [x] Geo Location - Used to [estimate distance](http://www.johndcook.com/python_longitude_latitude.html) from one location to another.
+    - [x] Latitude
+    - [x] Longitude
+  - [x] Notes
 - [ ] Data regarding movement of speakers
   - [ ] Record for local speakers:
     - [ ] Identity of speaker
