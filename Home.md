@@ -33,7 +33,7 @@ listed below by version number.
 You may be able to help in the development of pyTalkManager in various ways.
 
 - **Coders**:
-    - If you how to code, you can contribute by helping directly with the development of pyTalkManager. Everyone who is willing to help in coding is welcomed.
+    - If you how to code, you can contribute by helping directly with the development of pyTalkManager.
 - **Beta testers**:
     - Run the beta version of pyTalkManager and report bugs you find. A big part of developing any software is finding and fixing bugs.
 - **Writers**:
