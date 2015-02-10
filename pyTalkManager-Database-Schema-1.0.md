@@ -1,5 +1,6 @@
 # SQL Schema for pyTalkManager 1.0
-This is the current state of the  SQLite database schema for pyTalkManager 1.0
+This was the original state of the SQLite database schema for pyTalkManager 1.0
+The schema has changed slightly since then.
 
 [![pyTalkManager SQLite Schema - Screenshot from 2014-11-12 13:54:47](https://raw.githubusercontent.com/wiki/TheoDevelopers/pyTalkManager/images/SQLiteSchema.png)](https://raw.githubusercontent.com/wiki/TheoDevelopers/pyTalkManager/images/SQLiteSchema.png)
 
