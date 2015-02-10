@@ -5,22 +5,23 @@ This is the road map for the development of pyTalkManager 1.0. Features and requ
 ## Functional Requirements
 
 - [ ] Data about individuals must be collected
-  - [ ] Full Name
-  - [ ] Contact Information
-    - [ ] Phone number
-    - [ ] Email address
-  - [ ] Congregation
-  - [ ] Responsibility within the congregation
-    - [ ] Elder
-    - [ ] MS
-    - [ ] Publisher
+  - [x] Full Name
+  - [x] Contact Information
+    - [x] Phone number
+    - [x] Email address
+  - [x] Congregation
+  - [x] Responsibility within the congregation
+    - [x] Elder
+    - [x] MS
+    - [x] Publisher
   - [ ] List of Talks Prepared
-  - [ ] Notes
+  - [x] Notes
 - [x] Data about the congregation that must be collected
   - [x] Name
   - [x] Contact Information
     - [x] Phone number
     - [x] Email address - In many Sign Language congregations an email will be used for speakers to send their scriptures and/or pictures to be used during their talk.
+    - [ ] Indetify the COBE of the congregation.
   - [x] Address
   - [x] Geo Location - Used to [estimate distance](http://www.johndcook.com/python_longitude_latitude.html) from one location to another.
     - [x] Latitude
@@ -45,10 +46,6 @@ This is the road map for the development of pyTalkManager 1.0. Features and requ
 - [ ] Method to output reports
   - [ ] Create talk schedule for congregation backboard
     - [ ] Reports should be created from templates the user can create or modify.
-- [ ] Every edit made to the database must be documented with the following:
-  - [ ] Name of the editor (the talk coordinator)
-  - [ ] Date and Time the edit was made
-- [ ] The talk coordinator making the edits to the database must be identified, information is saved in config.ini.
 
 ## Usability Requirements
 
