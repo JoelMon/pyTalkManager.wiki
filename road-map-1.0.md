@@ -67,7 +67,7 @@ This is the road map for the development of pyTalkManager 1.0. Features and requ
 
 ## +
 
-- [ ] Must use a relational database
+- [x] Must use a relational database
 - [ ] Must be cross platform
   - [ ] Linux
   - [ ] Mac OSX
