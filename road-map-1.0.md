@@ -51,7 +51,7 @@ This is the road map for the development of pyTalkManager 1.0. Features and requ
 
 - [ ] Documentation will be provided via the project's wiki.
   - [ ] pyTalkManager will suggest to the user to find help at the wiki
-- [ ] The UI will have tool tips to aid CTC in understanding the tools
+- [ ] The UI will have tool tips to aid PTC in understanding the tools
 
 ## Reliability Requirements
 
