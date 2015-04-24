@@ -77,14 +77,14 @@ source code and continue to develop the project under a new name. This
 is called forking. This is what happened to the
 [OpenOffice.org](http://www.OpenOffice.org) project. Many people felt
 the project wasn't moving in the right direction and were unhappy with
-the state of OpenOffice.org. They took action and forked project.
+the state of OpenOffice.org. They took action and forked the project.
 [LibreOffice](https://www.libreoffice.org/) is now a much better
 office suite than OpenOffice.org has ever been.
 
 More over, what if you love pyTalkManager but wish there were an
 Android and/or iPhone app that can import the pyTalkManager's
 database? Since pyTalkManager and its tools are open sourced, creating
-such app isn't only possible but not difficult.
+such app isn't only possible but also not difficult.
 
 Perhaps you don't like pyTalkManager and decide to build another
 application. Create your application and import pyTalkManager's
