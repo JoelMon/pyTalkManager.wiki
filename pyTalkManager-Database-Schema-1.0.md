@@ -2,8 +2,10 @@
 This was the original state of the SQLite database schema for pyTalkManager 1.0
 The schema has changed slightly since then.
 
+## Image Representation of the Schema
 [![pyTalkManager SQLite Schema - Screenshot from 2014-11-12 13:54:47](https://raw.githubusercontent.com/wiki/TheoDevelopers/pyTalkManager/images/SQLiteSchema.png)](https://raw.githubusercontent.com/wiki/TheoDevelopers/pyTalkManager/images/SQLiteSchema.png)
 
+## SQL Schema
 ```sql
 DROP TABLE IF EXISTS "Assignment";
 CREATE TABLE Assignment (

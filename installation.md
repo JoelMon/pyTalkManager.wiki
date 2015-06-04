@@ -24,7 +24,7 @@ pyTalkmanager to run. pySide can be downloaded from [here]
 
 ### Windows
 
-At the moment it requires a bit of effort to run pyTalkManager in its current
+At the moment it requires a of effort to run pyTalkManager in its current
 state on Windows.
 
 Download the source files for pyTalkManager from the [pyTalkManager
