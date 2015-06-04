@@ -7,8 +7,8 @@ what you are doing.
 pyTalkManager will be compiled for Windows and packaged for Linux and Mac OS X
 for easy installation once pyTalkManager v.1.0 has been released.
 
-If you are still curious and want to install pyTalkManager as it is being
-developed then you can follow the instructions in this section to do so.
+If you are curious and would like to install pyTalkManager as it is being
+developed, follow the following instructions.
 
 
 ## Dependencies
