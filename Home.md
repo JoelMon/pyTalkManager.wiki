@@ -6,7 +6,7 @@ planned features, and instructions on how you can help the project
 grow. Continue checking back often to follow our progress.
 
 
-##Installation
+## Installation
 
 Information regarding installing pyTalkManager on various systems can
 be found in the
@@ -14,21 +14,21 @@ be found in the
 page.
 
 
-##Planning
+## Planning
 
 Documentation of the planning processes are included in this
 section. Past, current, and future versions of pyTalkManager are
 listed below by version number.
 
 
-###Version 1.0
+### Version 1.0
 
 - [[Road Map 1.0]]
 - [[User Case 1.0]]
 - [[pyTalkManager Database Schema 1.0]]
 
 
-##Helping pyTalkManager
+## Helping pyTalkManager
 
 You may be able to help in the development of pyTalkManager in various ways.
 
